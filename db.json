@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "totalPaid": 1040000,
+    "pendingFees": 0,
+    "overdue": 0
+  },
+  "transactions": [
+    {
+      "id": "1",
+      "date": "2026-03-10",
+      "description": "First Semester Tuition",
+      "amount": 995000,
+      "status": "Paid"
+    },
+    {
+      "id": "2",
+      "date": "2026-03-14",
+      "description": "Library Fee",
+      "amount": 50000,
+      "status": "Paid"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

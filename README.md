@@ -113,3 +113,5 @@ You can enter any text into the Registration Number and Password fields to safel
 ## 🤝 Acknowledgment
 
 Built as part of a frontend engineering challenge to demonstrate UI/UX product thinking, state management, and modern React development practices.
+
+Developed by: Adaeze Anigbata | Frontend Developer
